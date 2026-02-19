@@ -1,0 +1,272 @@
+{% extends 'layout.html' %}
+{% block content %}
+ 
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="heroContent">
+        <h1 class="heroTitle">Build Safely From Abroad-Without Fear of Fraud</h1>
+        <p class="heroSubtitle">
+          Verified builders, milestone escrow payments, and real-time progress tracking for diaspora property owners
+        </p>
+
+        <div class="heroButtons">
+          <a href="{{url_for('contact_page')}}" class="primaryButton">Get Started</a>
+          <a href="{{url_for('builders_page')}}" class="secondaryButton">Explore Verified Builders</a>
+        </div>
+
+        <p class="trustBar">Verified Builders. Secure Payments. Transparent Progress Updates.</p>
+      </div>
+    </section>
+
+    <!-- Why 47Builders Exists -->
+    <section class="section">
+      <div class="sectionContent">
+        <h2 class="sectionTitle">Why 47Builders Exists</h2>
+        <p class="sectionText">
+          Building from the diaspora shouldn’t be stressful or risky.
+          47Builders gives you a trusted, technology-driven platform to hire verified professionals,
+          manage construction milestones, and ensure every phase of your project is delivered exactly as promised.
+        </p>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section" id="how-it-works">
+      <div class="sectionContent">
+        <h2 class="sectionTitle">How It Works</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>1. Find Verified Builders</h3>
+            <p>
+              Browse a curated list of vetted builders and artisans, complete with ID verification,
+              past projects, and authentic reviews.
+            </p>
+          </div>
+          <div class="card">
+            <h3>2. Get Transparent Quotes</h3>
+            <p>
+              Submit your project details and receive structured quotes you can compare side-by-side.
+            </p>
+          </div>
+          <div class="card">
+            <h3>3. Track Your Build Remotely</h3>
+            <p>
+              Monitor progress with photo and video reports, milestone updates, and real-time messaging.
+            </p>
+          </div>
+          <div class="card">
+            <h3>4. Pay Securely with Escrow</h3>
+            <p>
+              Your funds are protected and only released after approved milestones, ensuring full accountability.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Diaspora Clients Trust 47Builders -->
+    <section class="section">
+      <div class="sectionContent">
+        <h2 class="sectionTitle">Why Diaspora Clients Trust 47Builders</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Full Verification</h3>
+            <p>
+              Every builder is checked through KYC, NIN/CAC validation, portfolio review, and manual screening.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Zero Guesswork</h3>
+            <p>
+              You get weekly updates, site reports, and clear timelines.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Fraud Resistant System</h3>
+            <p>
+              Your money never goes directly to a builder, it stays secured until the work is done.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Transparent Project Management</h3>
+            <p>
+              Milestones, tasks, and media updates keep you in control from start to finish.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Years of Experience
+            </h3>
+            <p>
+              Our years of Experience in the construction industry gives us an advantage over our compititors
+            </p>
+          </div>
+          <div class="card">
+            <h3>Our Value System</h3>
+            <p>
+              Our values stand us tall amongst compititors. When it comes to quality we remain uncompromised.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- For Builders and Artisans -->
+    <section class="section" id="builders">
+      <div class="sectionContent">
+        <h2 class="sectionTitle">For Builders and Artisans</h2>
+        <p class="sectionText">
+          Earn more, build your reputation, and work with high-value clients around the world.
+        </p>
+        <p class="sectionText">
+          Register, get verified, and start receiving projects from trusted diaspora clients.
+        </p>
+        <a href="{{url_for('artisan_signup_page')}}" class="primaryButton">
+          Become a Verified Builder or Artisan
+        </a>
+      </div>
+    </section>
+
+    <!-- Placeholder for Artisans -->
+    <section class="section" id="artisans">
+      <div class="sectionContent">
+        <h2 class="sectionTitle">Top Artisans</h2>
+        <p class="sectionText">
+          Here is a preview of the type of artisans you will find on 47Builders.
+          These are placeholders, to be replaced with live data from your platform.
+        </p>
+        <div class="grid">
+          <div class="card artisan-card">
+            <div class="avatarPlaceholder">AP</div>
+            <h3>Engineer Charle</h3>
+            <p class="tag">Bricklayer/Mason</p>
+            <p class="meta">Benin, Nigeria</p>
+            <p class="meta">Rating 8.9 1200 jobs completed</p>
+          </div>
+          <div class="card artisan-card">
+            <div class="avatarPlaceholder">AC</div>
+            <h3>Jacob Paul</h3>
+            <p class="tag">Carpenter and Furniture Maker</p>
+            <p class="meta">Abuja, Nigeria</p>
+            <p class="meta">Rating 4.7 850 jobs completed</p>
+          </div>
+          <div class="card artisan-card">
+            <div class="avatarPlaceholder">PL</div>
+            <h3>Thankgod Okoh</h3>
+            <p class="tag">Plumber</p>
+            <p class="meta">Port Harcourt, Nigeria</p>
+            <p class="meta">Rating 4.8 1960 jobs completed</p>
+          </div>
+          <div class="card artisan-card">
+            <div class="avatarPlaceholder">TL</div>
+            <h3>Abayomi Ade</h3>
+            <p class="tag">Tiler and Finishing Expert</p>
+            <p class="meta">Enugu, Nigeria</p>
+            <p class="meta">Rating 5.0 6604 jobs completed</p>
+          </div>
+          <div class="card artisan-card">
+            <div class="avatarPlaceholder">PL</div>
+            <h3>Ella James</h3>
+            <p class="tag">Interio designer</p>
+            <p class="meta">Asaba, Nigeria</p>
+            <p class="meta">Rating 4.8 1960 jobs completed</p>
+          </div>
+          <div class="card artisan-card">
+            <div class="avatarPlaceholder">TL</div>
+            <h3>Favour Osas</h3>
+            <p class="tag">Painting</p>
+            <p class="meta">Enugu, Nigeria</p>
+            <p class="meta">Rating 5.0 6604 jobs completed</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Builders -->
+    <section class="section">
+      <div class="sectionContent">
+        <h2 class="sectionTitle">Meet Our Verified Professionals</h2>
+        <p class="sectionText">
+          From masons and carpenters to electricians, plumbers, and structural engineers,
+          all profiles are verified and rated by real clients.
+        </p>
+        <a href="{{url_for('artisans_page')}}" class="secondaryButton">
+          Browse Builders and Artisans
+        </a>
+      </div>
+    </section>
+
+    <!-- Project Transparency -->
+    <section class="section">
+      <div class="sectionContent">
+        <h2 class="sectionTitle">Construction Progress You Can See</h2>
+        <p class="sectionText">
+          Get photo and video reports, milestone timelines, and direct communication with your builder,
+          all inside one secure dashboard.
+        </p>
+      </div>
+    </section>
+
+    <!-- Escrow and Payments -->
+    <section class="section">
+      <div class="sectionContent">
+        <h2 class="sectionTitle">Secure Payments That Protect Your Investment</h2>
+        <p class="sectionText">
+          Your funds are held safely until each milestone is completed. No surprises, no shortcuts, no fraud.
+        </p>
+        <a href="{{url_for('contact_page')}}" class="primaryButton">
+          Start Your Project Safely
+        </a>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section">
+      <div class="sectionContent">
+        <h2 class="sectionTitle">Real Stories. Real Homes. Real Results.</h2>
+        <div class="testimonial">
+          <p>
+            “I built my home in Lagos without travelling once. 47Builders matched me with a verified builder,
+            and the escrow system gave me complete peace of mind.”
+          </p>
+          <p class="testimonialAuthor">Chinwe, UK Based Client</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="section" id="get-started">
+      <div class="sectionContent">
+        <h2 class="sectionTitle">Ready to Build Back Home With Confidence</h2>
+        <div class="heroButtons">
+          <a href="{{url_for('contact_page')}}" class="primaryButton">Get Started</a>
+          <a href="{{url_for('contact_page')}}" class="secondaryButton">Talk to Our Support Team</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="sectionContent">
+        <h2 class="sectionTitle">Contact Us</h2>
+        <p class="sectionText">
+          Share your project details and our team will connect you with verified builders and artisans.
+        </p>
+        <form class="form" id="contactForm">
+          <div class="formRow">
+            <input type="text" name="name" placeholder="Full Name" class="input" required />
+            <input type="email" name="email" placeholder="Email" class="input" required />
+          </div>
+          <div class="formRow">
+            <input type="text" name="country" placeholder="Country of Residence" class="input" />
+            <input type="text" name="location" placeholder="Project Location (City, Country)" class="input" />
+          </div>
+          <textarea name="project" placeholder="Tell us about your project" class="textarea" required></textarea>
+          <button type="submit" class="primaryButton">
+            Submit Project
+          </button>
+          <p class="formMessage" id="formMessage"></p>
+        </form>
+      </div>
+    </section>
+  
+{% endblock content %}
